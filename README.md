@@ -92,6 +92,7 @@ A collection of my LeetCode solutions implemented in Python. This repository tra
 | [1193-monthly-transactions-i](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1193-monthly-transactions-i) |
 | [1211-queries-quality-and-percentage](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1211-queries-quality-and-percentage) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1633-percentage-of-users-attended-a-contest) |
+| [1667-fix-names-in-a-table](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1667-fix-names-in-a-table) |
 | [1729-find-followers-count](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1729-find-followers-count) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1978-employees-whose-manager-left-the-company) |
 <!---LeetCode Topics End-->
