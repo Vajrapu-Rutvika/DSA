@@ -93,4 +93,5 @@ A collection of my LeetCode solutions implemented in Python. This repository tra
 | [1211-queries-quality-and-percentage](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1211-queries-quality-and-percentage) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1729-find-followers-count](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1729-find-followers-count) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1978-employees-whose-manager-left-the-company) |
 <!---LeetCode Topics End-->
