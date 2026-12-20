@@ -81,5 +81,6 @@ A collection of my LeetCode solutions implemented in Python. This repository tra
 ## Database
 |  |
 | ------- |
+| [1211-queries-quality-and-percentage](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1211-queries-quality-and-percentage) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1633-percentage-of-users-attended-a-contest) |
 <!---LeetCode Topics End-->
