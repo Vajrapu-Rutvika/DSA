@@ -78,4 +78,8 @@ A collection of my LeetCode solutions implemented in Python. This repository tra
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Vajrapu-Rutvika/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Database
+|  |
+| ------- |
+| [1633-percentage-of-users-attended-a-contest](https://github.com/Vajrapu-Rutvika/DSA/tree/master/1633-percentage-of-users-attended-a-contest) |
 <!---LeetCode Topics End-->
